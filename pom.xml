@@ -5,7 +5,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>dev.watchlog</groupId>
   <artifactId>watchlog</artifactId>
-  <version>0.1.0</version>
+  <version>0.3.0</version>
   <packaging>jar</packaging>
   <name>Watchlog Java SDK</name>
   <description>Official Java SDK for the Watchlog watch price tracking API.</description>

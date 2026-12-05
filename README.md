@@ -26,14 +26,14 @@ Then add it to your project. Maven:
 <dependency>
   <groupId>dev.watchlog</groupId>
   <artifactId>watchlog</artifactId>
-  <version>0.1.0</version>
+  <version>0.3.0</version>
 </dependency>
 ```
 
 Gradle, with `mavenLocal()` in your repositories:
 
 ```kotlin
-implementation("dev.watchlog:watchlog:0.1.0")
+implementation("dev.watchlog:watchlog:0.3.0")
 ```
 
 ## Get your API key
